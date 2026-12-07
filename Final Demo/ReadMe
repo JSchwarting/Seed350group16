@@ -1,0 +1,7 @@
+ReadMe Final Demo
+
+The purpose of this readme is to organize the final demo folder. 
+Folders:
+Final Demo Video: Contains 2 videos, part a and b, which is our 40 second 7 turn run split into two parts for file size requirements.
+New Arduino/6 inch fix: Contains our final Arduino code, 6 inch fix refers to the 6 inch "creep" state just in case the markers are too far away for the camera to see
+Pi Final Code: Is the rasberry pi final camera code, with our fixes for lighting and pixel counting. 
